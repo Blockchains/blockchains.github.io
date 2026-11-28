@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GPUGIT</title>
-  <meta name="description" content="GPUGIT routes one NVIDIA GPU to one open-weight stack. Four steps, one decision.">
+  <title>GPU Router</title>
+  <meta name="description" content="GPU Router locks one open model and one engine fork to the NVIDIA GPU you have.">
   <style>
     body { margin: 0; background: #141311; color: #f3eee6; font: 15px/1.5 ui-monospace, monospace; }
     main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
@@ -13,52 +13,65 @@
     .muted { color: #a39b90; }
     section { border: 1px solid #3a342c; border-radius: 1.25rem; padding: 1rem; margin-top: 1rem; background: #1e1c18; }
     pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #141311; padding: 0.8rem; border-radius: 0.8rem; }
+    li { margin: 0.35rem 0; }
   </style>
 </head>
 <body>
 <main>
-  <p class="muted">GPUrouters · Blockchain Lab · checked 28 Nov 2026</p>
-  <h1>GPUGIT</h1>
-  <p>One NVIDIA card. One job. A first reply inside ten minutes, or a plain reason why not. This page does not run a model. No measured tokens per second.</p>
+  <p class="muted">GPU Router · Blockchain Lab · checked 28 Nov 2026</p>
+  <h1>GPU Router</h1>
+  <p>One NVIDIA card. One job. The desk locks a model, a serve command, and a localhost request. This page does not run a model. No measured tokens per second.</p>
+  <section>
+    <h2>Desk catalogue</h2>
+    <p>390 open-weight routes. 89 NVIDIA cards, from the GTX 1060 through B200, plus laptop and workstation SKUs. That is the catalogue in the router build, not a benchmark.</p>
+    <p>Weight and KV figures are estimates for fit. Extra GGUF repository names follow the bartowski pattern and were not re-checked. UNVERIFIED. Licences marked UNVERIFIED were not opened.</p>
+    <p>Fast chat still prefers Qwen2.5-1.5B-Instruct Q4_K_M, labeled 986 MB, Apache-2.0. Source: <a href="https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF">Hugging Face card</a>.</p>
+  </section>
   <section>
     <h2>Install</h2>
     <p>The script checks for nvidia-smi and prints the pinned download. It does not install a driver. UNTESTED on hardware.</p>
     <pre>curl -fsSL https://raw.githubusercontent.com/Blockchains/gpugit/main/install.sh | sh</pre>
   </section>
   <section>
-    <h2>Pinned jobs</h2>
-    <p>Chat and a small localhost API use Qwen2.5-1.5B-Instruct Q4_K_M, labeled 986 MB, apache-2.0, on llama.cpp. Source: <a href="https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF">Hugging Face card</a>. The 4 GB working-set floor is an estimate.</p>
-    <p>Voice uses whisper.cpp tiny: 75 MiB on disk, about 273 MB in memory, from the project README. MIT.</p>
-    <p>Images and video are refused. ComfyUI is forked, but no checkpoint size was verified.</p>
-  </section>
-  <section>
-    <h2>Clock at 100 Mbps</h2>
-    <p>Chat file, design targets, not a measurement: install 45s, detect 5s, resolve 2s, download about 79s, verify 8s, start 20s, smoke 15s. Sum about 174s. North star is 600s. At 10 Mbps the desk refuses.</p>
-  </section>
-  <section>
-    <h2>Cards</h2>
+    <h2>Cards with a source</h2>
     <ul>
       <li>RTX 4060, 8 GB GDDR6. <a href="https://nvidianews.nvidia.com/news/geforce-rtx-4060-family-is-here-nvidias-revolutionary-ada-lovelace-architecture-comes-to-core-gamers-everywhere-starting-at-299">NVIDIA, 18 May 2023</a>.</li>
       <li>RTX 4090, 24 GB GDDR6X, capability 8.9. <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/">NVIDIA</a>.</li>
-      <li>H100 SXM, 80 GB. <a href="https://www.nvidia.com/en-eu/data-center/h100/">NVIDIA</a>. NVL is 94 GB and is not this row.</li>
+      <li>H100 SXM, 80 GB. <a href="https://www.nvidia.com/en-eu/data-center/h100/">NVIDIA</a>. NVL is 94 GB and is a different row on the desk.</li>
+    </ul>
+    <p class="muted">Every other card on the desk uses the usual SKU capacity. Those pages were not re-opened this session.</p>
+  </section>
+  <section>
+    <h2>Forks you can clone</h2>
+    <p>GitHub returned a public page for each of these on 28 Nov 2026. Clone, then follow that project's own install. Nothing here was built or run on a GPU. UNTESTED.</p>
+    <ul>
+      <li><a href="https://github.com/Blockchains/ollama">ollama</a><pre>git clone --depth 1 https://github.com/Blockchains/ollama.git</pre></li>
+      <li><a href="https://github.com/Blockchains/vllm">vllm</a><pre>git clone --depth 1 https://github.com/Blockchains/vllm.git</pre></li>
+      <li><a href="https://github.com/Blockchains/sglang">sglang</a><pre>git clone --depth 1 https://github.com/Blockchains/sglang.git</pre></li>
+      <li><a href="https://github.com/Blockchains/TensorRT-LLM">TensorRT-LLM</a><pre>git clone --depth 1 https://github.com/Blockchains/TensorRT-LLM.git</pre></li>
+      <li><a href="https://github.com/Blockchains/whisper.cpp">whisper.cpp</a><pre>git clone --depth 1 https://github.com/Blockchains/whisper.cpp.git</pre></li>
+      <li><a href="https://github.com/Blockchains/ComfyUI">ComfyUI</a><pre>git clone --depth 1 https://github.com/Blockchains/ComfyUI.git</pre></li>
+      <li><a href="https://github.com/Blockchains/LocalAI">LocalAI</a><pre>git clone --depth 1 https://github.com/Blockchains/LocalAI.git</pre></li>
+      <li><a href="https://github.com/Blockchains/gpustack">gpustack</a><pre>git clone --depth 1 https://github.com/Blockchains/gpustack.git</pre></li>
+      <li><a href="https://github.com/Blockchains/litellm">litellm</a><pre>git clone --depth 1 https://github.com/Blockchains/litellm.git</pre></li>
+      <li><a href="https://github.com/Blockchains/open-webui">open-webui</a><pre>git clone --depth 1 https://github.com/Blockchains/open-webui.git</pre></li>
+      <li><a href="https://github.com/Blockchains/flash-attention">flash-attention</a><pre>git clone --depth 1 https://github.com/Blockchains/flash-attention.git</pre></li>
+      <li><a href="https://github.com/Blockchains/text-generation-inference">text-generation-inference</a><pre>git clone --depth 1 https://github.com/Blockchains/text-generation-inference.git</pre></li>
+      <li><a href="https://github.com/Blockchains/llama-cpp-python">llama-cpp-python</a><pre>git clone --depth 1 https://github.com/Blockchains/llama-cpp-python.git</pre></li>
+      <li><a href="https://github.com/Blockchains/exllamav2">exllamav2</a><pre>git clone --depth 1 https://github.com/Blockchains/exllamav2.git</pre></li>
+      <li><a href="https://github.com/Blockchains/bitsandbytes">bitsandbytes</a><pre>git clone --depth 1 https://github.com/Blockchains/bitsandbytes.git</pre></li>
+      <li><a href="https://github.com/Blockchains/flash-linear-attention">flash-linear-attention</a><pre>git clone --depth 1 https://github.com/Blockchains/flash-linear-attention.git</pre></li>
     </ul>
   </section>
   <section>
-    <h2>Forks</h2>
+    <h2>Fork requested, page not public yet</h2>
+    <p>GitHub answered 404 for these after a fork request on 28 Nov 2026. Use upstream until the Blockchains page appears. The desk serve command tries the fork first, then upstream.</p>
     <ul>
-      <li><a href="https://github.com/Blockchains/vllm">vllm</a></li>
-      <li><a href="https://github.com/Blockchains/ollama">ollama</a></li>
-      <li><a href="https://github.com/Blockchains/sglang">sglang</a></li>
-      <li><a href="https://github.com/Blockchains/gpustack">gpustack</a></li>
-      <li><a href="https://github.com/Blockchains/litellm">litellm</a></li>
-      <li><a href="https://github.com/Blockchains/open-webui">open-webui</a></li>
-      <li><a href="https://github.com/Blockchains/ComfyUI">ComfyUI</a></li>
-      <li><a href="https://github.com/Blockchains/whisper.cpp">whisper.cpp</a></li>
-      <li><a href="https://github.com/Blockchains/LocalAI">LocalAI</a></li>
-      <li><a href="https://github.com/Blockchains/TensorRT-LLM">TensorRT-LLM</a></li>
-      <li><a href="https://github.com/Blockchains/flash-attention">flash-attention</a></li>
+      <li>llama.cpp — <a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp</a></li>
+      <li>koboldcpp — <a href="https://github.com/LostRuins/koboldcpp">LostRuins/koboldcpp</a></li>
+      <li>text-generation-webui — <a href="https://github.com/oobabooga/text-generation-webui">oobabooga/text-generation-webui</a></li>
     </ul>
-    <p class="muted">llama.cpp did not fork: Blockchains/llama.cpp 404'd. Chat still points at <a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp</a>. Archived text-generation-inference was skipped. Catalogue: <a href="https://github.com/Blockchains/gpugit">Blockchains/gpugit</a>.</p>
+    <p class="muted">Catalogue repo: <a href="https://github.com/Blockchains/gpugit">Blockchains/gpugit</a>.</p>
   </section>
 </main>
 </body>
