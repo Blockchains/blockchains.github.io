@@ -1,7 +1,7 @@
 {
  "service": "gas",
  "description": "Multi-chain gas and fee tracker",
- "generated_at": "2026-12-12T03:19:31Z",
+ "generated_at": "2026-12-12T19:34:19Z",
  "source": "Public JSON-RPC (eth_gasPrice, eth_feeHistory, eth_blobBaseFee) + mempool.space",
  "source_url": "https://mempool.space/docs/api/rest",
  "built_by": "Blockchain Lab — https://blockchainlab.com",
@@ -13,37 +13,37 @@
    "chain_id": 1,
    "symbol": "ETH",
    "rpc": "https://ethereum-rpc.publicnode.com",
-   "gas_price_gwei": 0.052446,
+   "gas_price_gwei": 0.057957,
    "ok": true,
-   "base_fee_gwei": 0.051789,
+   "base_fee_gwei": 0.060189,
    "base_fee_trend_gwei": [
-    0.049663,
-    0.050308,
-    0.051658,
-    0.050971,
-    0.049364,
-    0.053999,
-    0.053314,
-    0.0533,
-    0.052742,
-    0.054273,
-    0.055351,
-    0.050167,
-    0.053483,
-    0.056989,
-    0.057235,
-    0.051543,
-    0.053967,
-    0.053624,
-    0.053542,
-    0.052446,
-    0.051789
+    0.063966,
+    0.067137,
+    0.060655,
+    0.054314,
+    0.060401,
+    0.065579,
+    0.067453,
+    0.068344,
+    0.068404,
+    0.071588,
+    0.066231,
+    0.067306,
+    0.067713,
+    0.066285,
+    0.064188,
+    0.063782,
+    0.060798,
+    0.059532,
+    0.057652,
+    0.057957,
+    0.060189
    ],
    "priority_slow_gwei": 0.0,
-   "priority_standard_gwei": 0.01,
-   "priority_fast_gwei": 0.277211,
-   "gas_used_ratio_avg": 0.5127,
-   "blob_base_fee_gwei": 0.003071777
+   "priority_standard_gwei": 0.02,
+   "priority_fast_gwei": 0.6,
+   "gas_used_ratio_avg": 0.4937,
+   "blob_base_fee_gwei": 0.003474846
   },
   {
    "chain": "Base",
@@ -76,46 +76,46 @@
     0.005,
     0.005
    ],
-   "priority_slow_gwei": 0.0005,
+   "priority_slow_gwei": 0.001,
    "priority_standard_gwei": 0.00115,
-   "priority_fast_gwei": 0.002593,
-   "gas_used_ratio_avg": 0.0458
+   "priority_fast_gwei": 0.005,
+   "gas_used_ratio_avg": 0.0802
   },
   {
    "chain": "Arbitrum One",
    "chain_id": 42161,
    "symbol": "ETH",
    "rpc": "https://arbitrum-one-rpc.publicnode.com",
-   "gas_price_gwei": 0.020258,
+   "gas_price_gwei": 0.020022,
    "ok": true,
-   "base_fee_gwei": 0.02,
+   "base_fee_gwei": 0.020022,
    "base_fee_trend_gwei": [
-    0.02001,
+    0.02004,
     0.02,
-    0.020026,
-    0.02005,
-    0.020056,
-    0.02,
-    0.020002,
-    0.02001,
-    0.020014,
-    0.02,
-    0.02,
+    0.020012,
     0.020016,
     0.02,
+    0.020012,
+    0.020032,
+    0.020046,
     0.02,
-    0.020336,
     0.02,
-    0.020224,
-    0.02025,
-    0.020258,
     0.02,
-    0.02
+    0.020014,
+    0.02,
+    0.02011,
+    0.020118,
+    0.02,
+    0.020002,
+    0.02,
+    0.020002,
+    0.020022,
+    0.020022
    ],
    "priority_slow_gwei": 0.0,
    "priority_standard_gwei": 0.0,
    "priority_fast_gwei": 0.0,
-   "gas_used_ratio_avg": 0.1755
+   "gas_used_ratio_avg": 0.054
   },
   {
    "chain": "OP Mainnet",
@@ -151,7 +151,7 @@
    "priority_slow_gwei": 1e-06,
    "priority_standard_gwei": 1e-06,
    "priority_fast_gwei": 0.005,
-   "gas_used_ratio_avg": 0.3626
+   "gas_used_ratio_avg": 0.3239
   },
   {
    "chain": "Polygon PoS",
@@ -160,7 +160,7 @@
    "rpc": "https://polygon-bor-rpc.publicnode.com",
    "gas_price_gwei": 280.0,
    "ok": true,
-   "base_fee_gwei": 246.705028,
+   "base_fee_gwei": 246.727165,
    "base_fee_trend_gwei": [
     250.0,
     250.0,
@@ -182,12 +182,12 @@
     250.0,
     250.0,
     250.0,
-    246.705028
+    246.727165
    ],
-   "priority_slow_gwei": 40.0,
+   "priority_slow_gwei": 78.0,
    "priority_standard_gwei": 78.0,
-   "priority_fast_gwei": 97.344,
-   "gas_used_ratio_avg": 0.1033
+   "priority_fast_gwei": 78.0,
+   "gas_used_ratio_avg": 0.1407
   },
   {
    "chain": "BNB Smart Chain",
@@ -222,17 +222,17 @@
    ],
    "priority_slow_gwei": 0.05,
    "priority_standard_gwei": 0.05,
-   "priority_fast_gwei": 0.075,
-   "gas_used_ratio_avg": 0.2163
+   "priority_fast_gwei": 0.1,
+   "gas_used_ratio_avg": 0.1585
   },
   {
    "chain": "Avalanche C-Chain",
    "chain_id": 43114,
    "symbol": "AVAX",
    "rpc": "https://avalanche-c-chain-rpc.publicnode.com",
-   "gas_price_gwei": 7.65357,
+   "gas_price_gwei": 7.5,
    "ok": true,
-   "base_fee_gwei": 7.654592,
+   "base_fee_gwei": 7.504141,
    "base_fee_trend_gwei": [
     7.5,
     7.5,
@@ -249,17 +249,17 @@
     7.5,
     7.5,
     7.5,
-    7.59004,
-    7.602254,
-    7.696236,
-    7.680554,
-    7.65357,
-    7.654592
+    7.5,
+    7.5,
+    7.5,
+    7.5,
+    7.5,
+    7.504141
    ],
-   "priority_slow_gwei": 0.1,
-   "priority_standard_gwei": 1.333783,
-   "priority_fast_gwei": 1.425,
-   "gas_used_ratio_avg": 0.0153
+   "priority_slow_gwei": 0.7776,
+   "priority_standard_gwei": 0.7776,
+   "priority_fast_gwei": 1.0,
+   "gas_used_ratio_avg": 0.005
   },
   {
    "chain": "Gnosis",
@@ -293,16 +293,16 @@
     0.0
    ],
    "priority_slow_gwei": 0.0,
-   "priority_standard_gwei": 0.000994,
+   "priority_standard_gwei": 0.001,
    "priority_fast_gwei": 1.5,
-   "gas_used_ratio_avg": 0.317
+   "gas_used_ratio_avg": 0.3143
   },
   {
    "chain": "Linea",
    "chain_id": 59144,
    "symbol": "ETH",
    "rpc": "https://linea-rpc.publicnode.com",
-   "gas_price_gwei": 0.827462,
+   "gas_price_gwei": 0.0625,
    "ok": true,
    "base_fee_gwei": 0.0,
    "base_fee_trend_gwei": [
@@ -328,9 +328,9 @@
     0.0,
     0.0
    ],
-   "priority_slow_gwei": 0.827462,
-   "priority_standard_gwei": 0.827462,
-   "priority_fast_gwei": 0.827462,
+   "priority_slow_gwei": 0.05,
+   "priority_standard_gwei": 0.06,
+   "priority_fast_gwei": 0.06,
    "gas_used_ratio_avg": 0.0001
   },
   {
@@ -367,7 +367,7 @@
    "priority_slow_gwei": 0.0,
    "priority_standard_gwei": 0.0,
    "priority_fast_gwei": 0.0,
-   "gas_used_ratio_avg": 0.0004
+   "gas_used_ratio_avg": 0.0001
   },
   {
    "chain": "zkSync Era",
@@ -439,7 +439,7 @@
    "priority_slow_gwei": 0.0,
    "priority_standard_gwei": 0.0,
    "priority_fast_gwei": 0.0,
-   "gas_used_ratio_avg": 0.0008
+   "gas_used_ratio_avg": 0.0015
   },
   {
    "chain": "Blast",
@@ -478,10 +478,10 @@
     200.0,
     200.0
    ],
-   "priority_slow_gwei": 0.0,
-   "priority_standard_gwei": 0.001,
-   "priority_fast_gwei": 0.003,
-   "gas_used_ratio_avg": 0.0485
+   "priority_slow_gwei": 0.001,
+   "priority_standard_gwei": 0.0011,
+   "priority_fast_gwei": 2.5,
+   "gas_used_ratio_avg": 0.0508
   },
   {
    "chain": "Fantom/Sonic",
@@ -516,7 +516,7 @@
    ],
    "priority_slow_gwei": 0.0,
    "priority_standard_gwei": 0.0,
-   "priority_fast_gwei": 0.0,
+   "priority_fast_gwei": 1.466667,
    "gas_used_ratio_avg": 0.99
   },
   {
@@ -550,10 +550,10 @@
     0.0005,
     0.0005
    ],
-   "priority_slow_gwei": 0.0,
-   "priority_standard_gwei": 1e-05,
-   "priority_fast_gwei": 0.0001,
-   "gas_used_ratio_avg": 0.0102
+   "priority_slow_gwei": 1e-05,
+   "priority_standard_gwei": 0.0001,
+   "priority_fast_gwei": 0.000361,
+   "gas_used_ratio_avg": 0.0116
   },
   {
    "chain": "Taiko",
@@ -567,21 +567,21 @@
     0.01,
     0.01,
     0.01,
-    0.01,
-    0.008756,
-    0.01,
-    0.01,
     0.008756,
     0.01,
     0.01,
     0.01,
     0.01,
     0.01,
+    0.01,
+    0.008756,
+    0.01,
+    0.01,
+    0.01,
     0.008756,
     0.01,
     0.01,
     0.01,
-    0.008756,
     0.01,
     0.01,
     0.008756
@@ -623,45 +623,45 @@
     0.0
    ],
    "priority_slow_gwei": 0.0,
-   "priority_standard_gwei": 1e-06,
+   "priority_standard_gwei": 0.0,
    "priority_fast_gwei": 1e-05,
-   "gas_used_ratio_avg": 0.0929
+   "gas_used_ratio_avg": 0.0088
   },
   {
    "chain": "Ink",
    "chain_id": 57073,
    "symbol": "ETH",
    "rpc": "https://rpc-gel.inkonchain.com",
-   "gas_price_gwei": 0.001005,
+   "gas_price_gwei": 0.001001,
    "ok": true,
-   "base_fee_gwei": 5e-06,
+   "base_fee_gwei": 1e-06,
    "base_fee_trend_gwei": [
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06,
-    5e-06
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06
    ],
    "priority_slow_gwei": 0.0,
    "priority_standard_gwei": 0.0,
    "priority_fast_gwei": 0.0,
-   "gas_used_ratio_avg": 0.1703
+   "gas_used_ratio_avg": 0.1481
   },
   {
    "chain": "Cronos",
@@ -697,7 +697,7 @@
    "priority_slow_gwei": 0.0,
    "priority_standard_gwei": 0.0,
    "priority_fast_gwei": 0.0,
-   "gas_used_ratio_avg": 0.0009
+   "gas_used_ratio_avg": 0.0002
   },
   {
    "chain": "Berachain",
@@ -730,14 +730,14 @@
     1.0,
     1.0
    ],
-   "priority_slow_gwei": 0.0,
+   "priority_slow_gwei": 0.001,
    "priority_standard_gwei": 0.001,
    "priority_fast_gwei": 1.0,
-   "gas_used_ratio_avg": 0.0275
+   "gas_used_ratio_avg": 0.0202
   }
  ],
  "bitcoin_sat_vb": {
-  "fastestFee": 3,
+  "fastestFee": 2,
   "halfHourFee": 1,
   "hourFee": 1,
   "economyFee": 1,
